@@ -14,9 +14,9 @@
 
 ### 💼 Current Role
 
-- **Flutter Developer | CI/CD & API Integrations** @ **Zencloud Technologies**
+- **Full Stack Mobile & Web AI Engineer** @ **Blackstone Data AI**
 
-I build and maintain cross-platform mobile applications with Flutter, REST APIs, Firebase, Supabase, FCM, GetX, and Bloc. I also work on Android and iOS deployment automation using GitHub Actions and Fastlane, with a strong focus on clean UI/UX, performance, and reliability.
+I build mobile apps, web platforms, and AI integrations that connect APIs to business workflows.
 
 ---
 
